@@ -1,0 +1,29 @@
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+✔ [1383/1384] Built Quartic (1.3s)
+Build completed successfully (1384 jobs).
+'Quartic.tangent' depends on axioms: [propext, Quot.sound]
+'Quartic.displacement' depends on axioms: [propext]
+'Quartic.product_sums' depends on axioms: [propext]
+'Quartic.distinct_sums_identity' depends on axioms: [propext, Quot.sound]
+'Quartic.twist_difference' depends on axioms: [propext, Quot.sound]
+'Quartic.twist_displacement' depends on axioms: [propext, Quot.sound]
+'Quartic.resolvent_polynomial' depends on axioms: [propext, Quot.sound]
+'Quartic.twist_polynomial' depends on axioms: [propext, Quot.sound]
+'Quartic.distinct_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quartic.distinct_twists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quartic.product_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quartic.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quartic.undo_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quartic.centered_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quartic.grade_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quartic.grade_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quartic.grade_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quartic.cycle_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quartic.cycle_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quartic.unipotent_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quartic.halfX_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quartic.local_half_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quartic.one_root_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay of Quartic
+replaying Quartic
+Build, axiom report and kernel replay completed.

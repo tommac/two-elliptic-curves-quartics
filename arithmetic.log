@@ -1,0 +1,6 @@
+Quartic example verified at 3, 5, 7 and 11.
+E1  y^2 = x^3 + (-1078) x^2 + (292985) x + (-3705625)
+E2  y^2 = x^3 + (-585970) x^2 + (89834873975) x + (-1156644902153125)
+2380 split quartics checked, including 308 with a zero pair sum.
+All six change-of-basis matrices checked. The orbit spans the eight trace-zero matrices.
+Quintic factors and discriminant arithmetic checked.

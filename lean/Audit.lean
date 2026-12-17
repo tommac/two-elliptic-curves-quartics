@@ -1,0 +1,24 @@
+import Quartic
+#print axioms Quartic.tangent
+#print axioms Quartic.displacement
+#print axioms Quartic.product_sums
+#print axioms Quartic.distinct_sums_identity
+#print axioms Quartic.twist_difference
+#print axioms Quartic.twist_displacement
+#print axioms Quartic.resolvent_polynomial
+#print axioms Quartic.twist_polynomial
+#print axioms Quartic.distinct_sums
+#print axioms Quartic.distinct_twists
+#print axioms Quartic.product_mem
+#print axioms Quartic.recover
+#print axioms Quartic.undo_choice
+#print axioms Quartic.centered_roots
+#print axioms Quartic.grade_span
+#print axioms Quartic.grade_difference
+#print axioms Quartic.grade_vanish
+#print axioms Quartic.cycle_order
+#print axioms Quartic.cycle_fixed
+#print axioms Quartic.unipotent_pow
+#print axioms Quartic.halfX_iff
+#print axioms Quartic.local_half_x
+#print axioms Quartic.one_root_suffices
